@@ -1,0 +1,13 @@
+__pycache__/
+.env
+*.pem
+*.kubeconfig
+private/
+evidence/
+*.zip
+*.log
+*.pdf
+*.html
+admin
+gmail
+viewer
